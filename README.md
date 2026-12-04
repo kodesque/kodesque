@@ -2,4 +2,4 @@
 
 [Discord | Rock'n'Code](https://discord.gg/vU3TEwqU2K)
 
-[License](https://github.com/kodesque/MMPLv3-noAI)
+[License | MMPLv3-noAI](https://github.com/kodesque/MMPLv3-noAI)
